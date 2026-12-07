@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="İşletme öğrencisi Nihal Tarhan'ın finans ve kodlama çalışmalarını tanıtan dijital kartvizit.">
+<title>Nihal Tarhan | İşletme Öğrencisi · Finansal Okuryazarlık</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#icerik">Ana içeriğe geç</a>
+<header class="bar">
+  <div class="bar-in">
+    <span class="brand">Nihal Tarhan</span>
+    <nav aria-label="Ana menü">
+      <ul>
+        <li><a href="#hakkimda">Hakkımda</a></li>
+        <li><a href="#ilgi">İlgi alanlarım</a></li>
+        <li><a href="#calismalar">Çalışmalarım</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="icerik">
+  <div class="wrap">
+    <section class="hero" id="hakkimda" aria-labelledby="h-hakkimda">
+      <div class="hero-text">
+        <h1 id="h-hakkimda">Merhaba, ben Nihal Tarhan.</h1>
+        <p class="lead">İşletme okuyorum. Para, risk ve getiri gibi kavramları herkesin anlayabileceği bir dille anlatmak ve bunları kodla uygulamalı hâle getirmek ilgimi çekiyor.</p>
+        <p>Finansal Yönetim dersinde öğrendiğim portföy riski kavramlarını, Kodlama Okuryazarlığı dersinde edindiğim Python ve web bilgisiyle küçük araçlara dönüştürmeye çalışıyorum. Bu sayfa, o çalışmaların kısa bir vitrini.</p>
+      </div>
+      <img src="assets/grafik.svg" width="480" height="360" alt="Yükselen bir çizgi grafiği ve yeşil ile sarı mum çubukları; finans temasını simgeleyen bir illüstrasyon">
+    </section>
+
+    <section id="ilgi" aria-labelledby="h-ilgi">
+      <h2 id="h-ilgi">İlgi alanlarım</h2>
+      <ul>
+        <li>Finansal okuryazarlık: temel kavramları sade anlatmak</li>
+        <li>Portföy yönetimi ve risk analizi</li>
+        <li>Finans için yazılım ve otomasyon fikirleri</li>
+      </ul>
+      <p>Web konusunda başvuru kaynağım <a href="https://developer.mozilla.org/tr/">MDN Web Docs</a>.</p>
+    </section>
+
+    <section id="calismalar" aria-labelledby="h-calismalar">
+      <h2 id="h-calismalar">Çalışmalarım</h2>
+      <ul class="cards">
+        <li class="card">
+          <h3>Kasa defteri</h3>
+          <p>Küçük bir işletmenin günlük gelir ve giderlerini kaydeden, kayıtları CSV dosyasında tutan ve günlük rapor üreten Python uygulaması.</p>
+          <p class="tag">Python · CSV · Ara Değerlendirme Ödevi 1</p>
+        </li>
+        <li class="card">
+          <h3>Portföy Risk Laboratuvarı</h3>
+          <p>Varlıkların birbiriyle ve piyasayla ilişkisini görmeyi kolaylaştıran, geliştirmeye devam ettiğim tek sayfalık bir web sitesi.</p>
+          <p class="tag">Web · Finansal Yönetim dersinden çıkan fikir</p>
+        </li>
+        <li class="card">
+          <h3>Bu sayfa</h3>
+          <p>HTML ile yapılandırılıp CSS ile biçimlendirilen dijital kartvizit. Ara Değerlendirme Ödevi 2'deki portfolyonun temeli olacak.</p>
+          <p class="tag">HTML · CSS · Ödev 5</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="iletisim" aria-labelledby="h-iletisim">
+      <h2 id="h-iletisim">İletişim</h2>
+      <p id="form-not">Bu form şimdilik bir iskelet; gönderilen veri bir yere iletilmez.</p>
+      <form action="#" method="post" aria-describedby="form-not">
+        <div>
+          <label for="ad">Adınız</label>
+          <input type="text" id="ad" name="ad" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="eposta">E-posta adresiniz</label>
+          <input type="email" id="eposta" name="eposta" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="mesaj">Mesajınız</label>
+          <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+        </div>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><p>© 2026 Nihal Tarhan · GEP1316 Kodlama Okuryazarlığı · <a href="https://github.com/">GitHub</a></p></div>
+</footer>
+</body>
+</html>
